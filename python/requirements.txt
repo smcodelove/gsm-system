@@ -1,0 +1,21 @@
+# Core Dependencies
+openai==1.3.0
+python-dotenv==1.0.0
+requests==2.31.0
+flask==3.0.0
+
+# Data Processing (M1 Compatible versions)
+pandas==2.0.3
+openpyxl==3.1.2
+numpy==1.24.3
+
+# Audio Processing
+pydub==0.25.1
+
+# FastAPI (Optional)
+fastapi==0.104.0
+uvicorn==0.24.0
+
+# Development Tools
+jupyter==1.0.0
+matplotlib==3.7.2
